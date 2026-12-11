@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#203e31">
+  <meta name="description" content="Café restoran Bulevar na Dobrinji u Sarajevu. Istražite ambijent i deserte, pronađite nas na mapi ili nas pozovite.">
+  <title>Bulevar · Café &amp; restoran na Dobrinji</title>
+  <link rel="icon" href="assets/znak.svg">
+  <link rel="stylesheet" href="stil.css">
+  <script defer src="bulevar.js"></script>
+</head>
+<body id="pocetna">
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <header class="wrap">
+    <a href="#pocetna" class="brand" aria-label="Bulevar, početna"><img src="assets/znak.svg" alt=""><span>Bulevar<small>CAFÉ &amp; RESTORAN</small></span></a>
+    <nav aria-label="Glavna navigacija"><a href="#ambijent">Ambijent</a><a href="#deserti">Deserti</a><a href="#kontakt">Kontakt</a></nav>
+    <a class="call" href="tel:+38761352620">Pozovi nas <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="sadrzaj">
+    <section class="hero wrap" aria-labelledby="naslov">
+      <div class="intro">
+        <p class="eyebrow"><i></i> Dobrinja · Sarajevo</p>
+        <h1 id="naslov">Vidimo se<br>na <em>Bulevaru.</em></h1>
+        <p class="desc">Na kafu, na nešto slatko ili na dugo druženje.<br>Vaš café restoran u srcu Dobrinje.</p>
+        <div class="actions"><a class="button" href="#deserti">Istraži deserte <span aria-hidden="true">↓</span></a><a class="textlink" href="#kontakt">Kako do nas <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="portrait">
+        <div class="photo"><img id="scene" src="assets/fasada.jpg" alt="Osvijetljena fasada i terasa Bulevara uvečer" fetchpriority="high">
+          <div class="caption"><div aria-live="polite"><small id="count">01 / 03</small><strong id="caption">Večer na Bulevaru</strong></div>
+          <div class="controls" hidden><button type="button" id="prev" aria-label="Prethodna fotografija">←</button><button type="button" id="next" aria-label="Sljedeća fotografija">→</button></div></div>
+        </div>
+        <div class="seal" aria-hidden="true"><small>DOBRINJA</small><b>B</b><small>SARAJEVO</small></div>
+      </div>
+    </section>
+    <div class="ribbon"><div class="wrap"><span>CAFÉ &amp; RESTORAN</span><b>✦</b><span>BULEVAR</span><b>✦</b><span>DOBRINJA, SARAJEVO</span></div></div>
+    <section id="deserti" class="wrap block">
+      <p class="eyebrow"><i></i> Iz naše ponude</p><h2>Nešto <em>slatko.</em></h2>
+      <div class="desserts">
+        <figure><img src="assets/baklava.jpg" alt="Zlatna baklava posuta zelenim pistacijama" loading="lazy"><figcaption>Baklava s pistacijama</figcaption></figure>
+        <figure><img src="assets/dubai.jpg" alt="Dubai čokolada poslužena na tanjiru s preljevom" loading="lazy"><figcaption>Dubai čokolada</figcaption></figure>
+        <figure><img src="assets/kakao.jpg" alt="Redovi čokoladnih zalogaja s kakaom i zelenim posipom" loading="lazy"><figcaption>Čokoladni zalogaji</figcaption></figure>
+      </div>
+    </section>
+    <section id="ambijent" class="ambience"><div class="wrap split">
+      <img src="assets/enterijer.jpg" alt="Svijetla unutrašnjost restorana sa zelenim sjedištima i velikim prozorima" loading="lazy">
+      <div><p class="eyebrow"><i></i> Naš ambijent</p><h2>Uz prozor ili<br><em>na terasi?</em></h2><p class="desc">Danju svjetlost ulazi kroz velike prozore, a uvečer svjetla terase obasjaju bulevar. Svratite i pronađite svoj omiljeni sto.</p><a class="textlink" href="#kontakt">Pronađi Bulevar <span aria-hidden="true">↗</span></a></div>
+    </div></section>
+  </main>
+  <footer id="kontakt"><div class="wrap footergrid"><div><p class="eyebrow"><i></i> Kontakt</p><h2>Svratite u <em>Bulevar.</em></h2></div>
+    <div><h3>Naša adresa</h3><address>Bulevar Branilaca Dobrinje 20<br>Dobrinja, Sarajevo<br>Bosna i Hercegovina</address>
+      <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Bulevar+Branilaca+Dobrinje+20%2C+Sarajevo%2C+Bosnia+and+Herzegovina" target="_blank" rel="noopener">Otvori na mapi ↗</a></div>
+    <div><h3>Telefon</h3><a href="tel:+38761352620">+387 61 35 26 20</a><br><a href="tel:+38761050504">+387 61 05 05 04</a></div>
+  </div></footer>
+</body></html>
